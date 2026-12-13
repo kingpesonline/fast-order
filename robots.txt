@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /pagefind/
 
-Sitemap: https://kingpesonline.github.io/fast-order/sitemap.xml
+Sitemap: https://fastorder.kingpes.net/sitemap.xml
